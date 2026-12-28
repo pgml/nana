@@ -127,13 +127,14 @@ return function(colors, highlight)
 	highlight("Number", { fg = C.yellow1 })
 	highlight("@punctuation.bracket", { fg = C.fg3 })
 	highlight("Special", { fg = C.cyan1 })
-	highlight("Constant", { fg = C.blue1 })
+	highlight("Constant", { fg = C.fg3 })
 	highlight("@variable", { fg = C.fg1 })
 
 	-- Zig
 	highlight("@lsp.typemod.function.declaration.zig", { fg = C.cyan1 })
 	highlight("@lsp.type.struct.zig", { fg = C.fg1 })
 	highlight("@lsp.typemod.namespace.declaration.zig", { fg = C.yellow1 })
+	highlight("@lsp.typemod.method.declaration.zig", { fg = C.cyan1 })
 
 	-- Odin
 	highlight("@function.definition.odin", { fg = C.cyan1 })
@@ -152,7 +153,7 @@ return function(colors, highlight)
 	-- C
 	highlight("@lsp.mod.defaultLibrary.c", { fg = C.fg1 })
 	highlight("@lsp.typemod.function.declaration.c", { fg = C.cyan1 })
-	highlight("@lsp.typemod.function.globalScope.c", { fg = C.blue1 })
+	highlight("@lsp.typemod.function.defaultLibrary.c", { fg = C.blue1 })
 	highlight("@lsp.typemod.variable.readonly.c", { fg = C.fg3 })
 	highlight("@lsp.type.function.c", { fg = C.blue1 })
 	highlight("@lsp.type.enumMember.c", { fg = C.fg1 })

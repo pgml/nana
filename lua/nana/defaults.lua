@@ -10,7 +10,7 @@ local dark = {
 
 	fg1          = "#dbdbdc",
 	fg2          = "#5f666b",
-	fg3          = "#cccccc",
+	fg3          = "#c0c0c0",
 	fg4          = "#46525c",
 
 	selection_bg = "#3f4750",
